@@ -23,13 +23,6 @@
 
 ---
 
-### 🌱 Currently Learning
-- Advanced Deep Learning Architectures  
-- Neural Decoding & Multimodal AI  
-- NLP Techniques for Low-Resource Languages
-
----
-
 ### 📫 Let's Connect
 <p align="left">
   <a href="https://www.linkedin.com/in/faeze-salehi7" target="_blank">
