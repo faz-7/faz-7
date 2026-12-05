@@ -9,15 +9,53 @@
 
 ---
 
-### 🛠️ Tech Stack & Tools
-<p align="left">
-  <img src="https://cdn.worldvectorlogo.com/logos/python-5.svg" alt="python" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-</p>
+## 🤝 Connect with Me
+
+\<p align="left"> \<a href="[https://linkedin.com/in/faeze-salehi7](https://linkedin.com/in/faeze-salehi7)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a> \<a href="mailto\:faezehsalehikahrizsangi\@gmail.com">\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>\</p>
+
+## 🛠️ Technical Skills
+
+\<table> \<tr> \<td width="50%" valign="top">
+
+### 💻 Programming Languages
+
+\<img src="[https://skillicons.dev/icons?i=python,cpp,java,cs,js](https://skillicons.dev/icons?i=python,cpp,java,cs,js)" />
+
+### 🤖 AI & Machine Learning
+
+\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow](https://skillicons.dev/icons?i=pytorch,tensorflow)" />
+
+- Deep Learning
+- Machine Learning
+- Neural Networks
+
+### 👁️ Computer Vision
+
+\<img src="[https://skillicons.dev/icons?i=opencv](https://skillicons.dev/icons?i=opencv)" />
+
+- YOLOv5
+- Vision Transformers
+- Object Detection
+
+\</td> \<td width="50%" valign="top">
+
+### 📝 NLP & Data Science
+
+- NLTK, Hazm, Word2Vec
+- RNN & Language Modeling
+- Text Processing
+- Data Analysis
+
+### ⚙️ Backend, Databases & Tools
+
+\<img src="[https://skillicons.dev/icons?i=django,dotnet,postgres,mongodb,git,linux](https://skillicons.dev/icons?i=django,dotnet,postgres,mongodb,git,linux)" />
+
+- Django & Django REST Framework
+- Oracle SQL, PostgreSQL, MongoDB
+- C# / .NET
+- GAMS & Mathematical Optimization
+
+\</td>
+\</tr>
+\</table>
+
