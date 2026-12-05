@@ -3,9 +3,8 @@
 
 ---
 
-
+📚 **M.Sc. in Artificial Intelligence Student – Brandenburgische Technische Universität**
 🎓 **B.Sc. in Computer Engineering – University of Isfahan**  
-📚 **M.Sc. in Artificial Intelligence Student – Brandenburgische Technische Universität** 
 💡 Passionate about combining **AI** with **Neuroscience & Psychology**  
 📽️ My B.Sc. thesis focused on **Personality Recognition from Video Data**   
 🧠 Exploring: **Deep Learning**, **NLP**, and **Brain-Inspired AI**
