@@ -9,18 +9,6 @@
 
 ---
 
-### 🚀 Featured Projects
-- 🎓 [Personality Trait Recognition](https://github.com/faz-7/Personality-Traits-Recognition)<br>
-  My Bachelor thesis project on personality recognition using video-based behavioral features.
-  
-- 🧠 [VGG-Based Personality Prediction](https://github.com/faz-7/VGG-Personality-Prediction)  
-  A deep learning project for predicting personality traits from visual cues using VGG and behavioral data.
-
-- 🔤 [NLP Word Prediction](https://github.com/faz-7/NLP-Word-Prediction)  
-  A language modeling project using N-grams and neural networks to predict next words in Persian text.
-
----
-
 ### 📫 Let's Connect
 <p align="left">
   <a href="https://www.linkedin.com/in/faeze-salehi7" target="_blank">
