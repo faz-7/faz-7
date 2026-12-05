@@ -1,8 +1,9 @@
 <h1 align="center">Hi 👋, I'm Faezeh Salehi</h1>
-<h3 align="center">Computer Engineering Graduate | Deep Learning & NLP Enthusiast | Neuro-AI Explorer</h3>
+<h3 align="center">M.Sc. Artificial Intelligence Student at BTU | Deep Learning & NLP Enthusiast | Neuro-AI Explorer</h3>
 
 ---
 
+📚 **M.Sc. in Artificial Intelligence Student – Brandenburgische Technische Universität** 
 🎓 **B.Sc. in Computer Engineering – University of Isfahan**  
 💡 Passionate about combining **AI** with **Neuroscience & Psychology**  
 📽️ My B.Sc. thesis focused on **Personality Recognition from Video Data**   
