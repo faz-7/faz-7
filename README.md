@@ -12,7 +12,7 @@
 ---
 
 ### 🚀 Featured Projects
-- 🎓 [Personality Trait Recognition](https://github.com/faz-7/Personality-Traits-Recognition)
+- 🎓 [Personality Trait Recognition](https://github.com/faz-7/Personality-Traits-Recognition)<br>
   My Bachelor thesis project on personality recognition using video-based behavioral features.
   
 - 🧠 [VGG-Based Personality Prediction](https://github.com/faz-7/VGG-Personality-Prediction)  
