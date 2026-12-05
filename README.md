@@ -26,7 +26,7 @@
   <a href="https://www.linkedin.com/in/faeze-salehi7" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="faeze-salehi" height="30" width="40" />
   </a>
-  <a href="mailto:faezesalehi.pub@gmail.com">
+  <a href="mailto:faezehsalehikahrizsangi@gmail.com">
     <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="email" height="30" width="40" />
   </a>
 </p>
