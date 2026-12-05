@@ -6,6 +6,7 @@
 📚 **M.Sc. Artificial Intelligence Student – Brandenburgische Technische Universität** <br>
 🎓 **B.Sc. Computer Engineering Graduate – University of Isfahan**  
 💡 Passionate about combining **AI** with **Neuroscience & Psychology**  
+📌 [**Personality-Traits-Recognition**](https://github.com/faz-7/Personality-Traits-Recognition) (B.Sc. thesis): Vision Transformer fusing video frames and facial landmarks, PyTorch.
 
 <p align="left">
   <a href="https://faz-7.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
